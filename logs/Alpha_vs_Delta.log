@@ -1,0 +1,3 @@
+Round 1: Alpha=rock | Delta=scissors => Alpha wins
+Round 2: Alpha=scissors | Delta=rock => Delta wins
+Round 3: Alpha=rock | Delta=rock => tie
